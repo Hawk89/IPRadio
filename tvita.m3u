@@ -405,7 +405,7 @@
         <i class="fa fa-envelope-open-text" aria-hidden="true"></i>
         <span class="bs-hub-lb">Iscriviti alla Newsletter</span>
         <span class="bs-hub-lb-s">Newsletter</span>
-                <span class="bs-hub-n" title="5.940 iscritti confermati">5.940</span>
+                <span class="bs-hub-n" title="5.945 iscritti confermati">5.945</span>
               </a>
 
       <a class="bs-hub-t" href="/radio/" title="Radio italiane in streaming">
@@ -475,7 +475,7 @@
               <p class="blog-card-sum">Quando un cliente segnala solo audio, solo video o flussi MPEG che non partono, il guasto raramente …</p>
               <div class="blog-card-meta">
                 <span><i class="fa fa-calendar-days"></i> 21 Dec 2026</span>
-                <span><i class="fa fa-eye"></i> 2</span>
+                <span><i class="fa fa-eye"></i> 15</span>
               </div>
             </div>
           </a>
@@ -490,7 +490,7 @@
 Perché lo stesso flusso …</p>
               <div class="blog-card-meta">
                 <span><i class="fa fa-calendar-days"></i> 27 Nov 2026</span>
-                <span><i class="fa fa-eye"></i> 524</span>
+                <span><i class="fa fa-eye"></i> 525</span>
               </div>
             </div>
           </a>
@@ -504,7 +504,7 @@ Perché lo stesso flusso …</p>
               <p class="blog-card-sum">Da oggi nella Community IPTV basta un solo link: dentro ci sono i canali che hai scelto tu e la guid…</p>
               <div class="blog-card-meta">
                 <span><i class="fa fa-calendar-days"></i> 21 Oct 2026</span>
-                <span><i class="fa fa-eye"></i> 2,541</span>
+                <span><i class="fa fa-eye"></i> 2,551</span>
               </div>
             </div>
           </a>
@@ -518,7 +518,7 @@ Perché lo stesso flusso …</p>
               <p class="blog-card-sum">La mia lista iptv m3u è la tua lista M3U personale. La costruisci tu, scegliendo canale per canale t…</p>
               <div class="blog-card-meta">
                 <span><i class="fa fa-calendar-days"></i> 21 Oct 2026</span>
-                <span><i class="fa fa-eye"></i> 1,308</span>
+                <span><i class="fa fa-eye"></i> 1,311</span>
               </div>
             </div>
           </a>
@@ -532,7 +532,7 @@ Perché lo stesso flusso …</p>
               <p class="blog-card-sum">Se ti sei chiesto perché lo stesso identico canale funzioni alla perfezione sullo smartphone e si ri…</p>
               <div class="blog-card-meta">
                 <span><i class="fa fa-calendar-days"></i> 14 Oct 2026</span>
-                <span><i class="fa fa-eye"></i> 407</span>
+                <span><i class="fa fa-eye"></i> 409</span>
               </div>
             </div>
           </a>
@@ -546,7 +546,7 @@ Perché lo stesso flusso …</p>
               <p class="blog-card-sum">In un servizio IPTV professionale non basta avere dei flussi video (i canali TV). Serve un sistema c…</p>
               <div class="blog-card-meta">
                 <span><i class="fa fa-calendar-days"></i> 08 Oct 2026</span>
-                <span><i class="fa fa-eye"></i> 496</span>
+                <span><i class="fa fa-eye"></i> 497</span>
               </div>
             </div>
           </a>
@@ -785,7 +785,7 @@ initScroller('blog-wrap', 'blog-track', 'blog-prev', 'blog-next', 'blog-card');
         </p>
         <form class="nl-form" id="nl-form" novalidate>
           <input type="text" name="website" id="nl-honey" tabindex="-1" autocomplete="off" aria-hidden="true">
-          <input type="hidden" name="csrf_token" id="nl-csrf" value="e38f270068c9e3d53afb55b53417c84fb6bb9ab3d233e0bce4b2a8e05b1b9e57">
+          <input type="hidden" name="csrf_token" id="nl-csrf" value="64eddd4d2c45dfeb347cc4a8f9be6c0c51f7ce65748c55754b919a97c5be521c">
           <div class="nl-field-wrap">
             <i class="fa fa-envelope nl-field-icon"></i>
             <input type="email" name="email" id="nl-email" class="nl-input"
@@ -805,7 +805,7 @@ initScroller('blog-wrap', 'blog-track', 'blog-prev', 'blog-next', 'blog-card');
 
                 <p class="nl-count">
           <span class="nl-count-dot" aria-hidden="true"></span>
-          <span><b>5.940</b> persone ricevono gi&agrave; la newsletter</span>
+          <span><b>5.945</b> persone ricevono gi&agrave; la newsletter</span>
         </p>
               </div>
 
@@ -1213,7 +1213,7 @@ initScroller('blog-wrap', 'blog-track', 'blog-prev', 'blog-next', 'blog-card');
 
   <form class="cmb-nl-form" id="cmb-nl-form" novalidate>
     <input type="text" name="website" id="cmb-nl-honey" tabindex="-1" autocomplete="off" aria-hidden="true">
-    <input type="hidden" name="csrf_token" id="cmb-nl-csrf" value="e38f270068c9e3d53afb55b53417c84fb6bb9ab3d233e0bce4b2a8e05b1b9e57">
+    <input type="hidden" name="csrf_token" id="cmb-nl-csrf" value="64eddd4d2c45dfeb347cc4a8f9be6c0c51f7ce65748c55754b919a97c5be521c">
     <label for="cmb-nl-email" class="cmb-nl-label">Iscriviti alla newsletter</label>
     <div class="cmb-nl-wrap">
       <i class="fa fa-envelope cmb-nl-icon"></i>
