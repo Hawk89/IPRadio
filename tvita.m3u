@@ -475,7 +475,7 @@
               <p class="blog-card-sum">Quando un cliente segnala solo audio, solo video o flussi MPEG che non partono, il guasto raramente …</p>
               <div class="blog-card-meta">
                 <span><i class="fa fa-calendar-days"></i> 21 Dec 2026</span>
-                <span><i class="fa fa-eye"></i> 28</span>
+                <span><i class="fa fa-eye"></i> 38</span>
               </div>
             </div>
           </a>
@@ -490,7 +490,7 @@
 Perché lo stesso flusso …</p>
               <div class="blog-card-meta">
                 <span><i class="fa fa-calendar-days"></i> 27 Nov 2026</span>
-                <span><i class="fa fa-eye"></i> 535</span>
+                <span><i class="fa fa-eye"></i> 541</span>
               </div>
             </div>
           </a>
@@ -504,7 +504,7 @@ Perché lo stesso flusso …</p>
               <p class="blog-card-sum">Da oggi nella Community IPTV basta un solo link: dentro ci sono i canali che hai scelto tu e la guid…</p>
               <div class="blog-card-meta">
                 <span><i class="fa fa-calendar-days"></i> 21 Oct 2026</span>
-                <span><i class="fa fa-eye"></i> 2,564</span>
+                <span><i class="fa fa-eye"></i> 2,587</span>
               </div>
             </div>
           </a>
@@ -518,7 +518,7 @@ Perché lo stesso flusso …</p>
               <p class="blog-card-sum">La mia lista iptv m3u è la tua lista M3U personale. La costruisci tu, scegliendo canale per canale t…</p>
               <div class="blog-card-meta">
                 <span><i class="fa fa-calendar-days"></i> 21 Oct 2026</span>
-                <span><i class="fa fa-eye"></i> 1,317</span>
+                <span><i class="fa fa-eye"></i> 1,325</span>
               </div>
             </div>
           </a>
@@ -532,7 +532,7 @@ Perché lo stesso flusso …</p>
               <p class="blog-card-sum">Se ti sei chiesto perché lo stesso identico canale funzioni alla perfezione sullo smartphone e si ri…</p>
               <div class="blog-card-meta">
                 <span><i class="fa fa-calendar-days"></i> 14 Oct 2026</span>
-                <span><i class="fa fa-eye"></i> 410</span>
+                <span><i class="fa fa-eye"></i> 413</span>
               </div>
             </div>
           </a>
@@ -546,7 +546,7 @@ Perché lo stesso flusso …</p>
               <p class="blog-card-sum">In un servizio IPTV professionale non basta avere dei flussi video (i canali TV). Serve un sistema c…</p>
               <div class="blog-card-meta">
                 <span><i class="fa fa-calendar-days"></i> 08 Oct 2026</span>
-                <span><i class="fa fa-eye"></i> 497</span>
+                <span><i class="fa fa-eye"></i> 505</span>
               </div>
             </div>
           </a>
@@ -785,7 +785,7 @@ initScroller('blog-wrap', 'blog-track', 'blog-prev', 'blog-next', 'blog-card');
         </p>
         <form class="nl-form" id="nl-form" novalidate>
           <input type="text" name="website" id="nl-honey" tabindex="-1" autocomplete="off" aria-hidden="true">
-          <input type="hidden" name="csrf_token" id="nl-csrf" value="f16d46b93a6d20866abc6a93299a205c63ed041f4dd99b83c51732d22188fa71">
+          <input type="hidden" name="csrf_token" id="nl-csrf" value="8d7d1f070c6c416bf2f0d75c46e89c864a1a4ed14f6cb0d52019798b4fcd0516">
           <div class="nl-field-wrap">
             <i class="fa fa-envelope nl-field-icon"></i>
             <input type="email" name="email" id="nl-email" class="nl-input"
@@ -1213,7 +1213,7 @@ initScroller('blog-wrap', 'blog-track', 'blog-prev', 'blog-next', 'blog-card');
 
   <form class="cmb-nl-form" id="cmb-nl-form" novalidate>
     <input type="text" name="website" id="cmb-nl-honey" tabindex="-1" autocomplete="off" aria-hidden="true">
-    <input type="hidden" name="csrf_token" id="cmb-nl-csrf" value="f16d46b93a6d20866abc6a93299a205c63ed041f4dd99b83c51732d22188fa71">
+    <input type="hidden" name="csrf_token" id="cmb-nl-csrf" value="8d7d1f070c6c416bf2f0d75c46e89c864a1a4ed14f6cb0d52019798b4fcd0516">
     <label for="cmb-nl-email" class="cmb-nl-label">Iscriviti alla newsletter</label>
     <div class="cmb-nl-wrap">
       <i class="fa fa-envelope cmb-nl-icon"></i>
